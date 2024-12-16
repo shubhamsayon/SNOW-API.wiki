@@ -1,5 +1,3 @@
-### Example: ServiceNow Incident Creation via POST Request
-
 ```javascript
 var requestBody = "{\"u_requested_for\":\"System Administrator\",\"u_short_description\":\"I need to upgrade my Antivirus\",\"u_email_id\":\"system.admin@example.com\",\"u_incident_state\":\"2\"}"; 
 
